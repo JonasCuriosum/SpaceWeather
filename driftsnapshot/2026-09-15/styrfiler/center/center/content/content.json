@@ -1,0 +1,572 @@
+{
+  "items": [
+    {
+      "id": "sun-live",
+      "buttonText": {
+        "sv": "Solen live",
+        "en": "Sun live"
+      },
+      "media": {
+        "sv": {
+          "left": {
+            "path": "https://umbra.nascom.nasa.gov/images/latest_aia_304.gif",
+            "title": "Solen live",
+            "text": "Livebild från NASA/SDO AIA 304."
+          },
+          "right": {
+            "path": "Skärm H/Solen Live Sv Norrsken skärm 3 skärmar875.png",
+            "title": "Solen live",
+            "text": "Introduktion."
+          }
+        },
+        "en": {
+          "left": {
+            "path": "https://umbra.nascom.nasa.gov/images/latest_aia_304.gif",
+            "title": "Sun live",
+            "text": "Live image from NASA/SDO AIA 304."
+          },
+          "right": {
+            "path": "Skärm H/Solen Live ENG Norrsken skärm 3 skärmar877.png",
+            "title": "Sun live",
+            "text": "Introduction."
+          }
+        }
+      },
+      "duration": 12
+    },
+    {
+      "id": "solar-wind",
+      "buttonText": {
+        "sv": "Solvinden",
+        "en": "Solar wind"
+      },
+      "media": {
+        "sv": {
+          "left": [
+            {
+              "path": "Skärm V/Solvind solen sv Norrsken 816.mp4",
+              "title": "Solvinden",
+              "text": ""
+            },
+            {
+              "path": "Skärm V/Solvind partiklar sv Norrsken 817.mp4",
+              "title": "Solvinden",
+              "text": ""
+            },
+            {
+              "path": "Skärm V/Solvind 3 Sv Norrsken 818.mp4",
+              "title": "Solvinden",
+              "text": ""
+            }
+          ],
+          "right": {
+            "path": "Skärm H/Solvinden Sv Norrsken skärm 3 skärmar815.png",
+            "title": "Solvinden",
+            "text": "Fördjupningsbild."
+          }
+        },
+        "en": {
+          "left": [
+            {
+              "path": "Skärm V/Solvind 1 Eng Norrsken 822.mp4",
+              "title": "Solar wind",
+              "text": ""
+            },
+            {
+              "path": "Skärm V/Solvind 2 Eng Norrsken 821.mp4",
+              "title": "Solar wind",
+              "text": ""
+            },
+            {
+              "path": "Skärm V/Solvind 3 Eng Norrsken 820.mp4",
+              "title": "Solar wind",
+              "text": ""
+            }
+          ],
+          "right": {
+            "path": "Skärm H/Solvinden Eng Norrsken skärm 3 skärmar819.png",
+            "title": "Solar wind",
+            "text": "Detail slide."
+          }
+        }
+      },
+      "duration": 12
+    },
+    {
+      "id": "magnetic-field",
+      "buttonText": {
+        "sv": "Magnetfältet",
+        "en": "Magnetic field"
+      },
+      "media": {
+        "sv": {
+          "left": {
+            "path": "Skärm V/Laddade partiklar SV Norrsken 857.mp4",
+            "title": "Magnetfältet",
+            "text": ""
+          },
+          "right": {
+            "path": "Skärm H/Magnetfältet SV Norrsken skärm 3 skärmar823.png",
+            "title": "Magnetfältet",
+            "text": "Fördjupningsbild."
+          }
+        },
+        "en": {
+          "left": {
+            "path": "Skärm V/Laddade partiklar Eng Norrsken 860.mp4",
+            "title": "Magnetic field",
+            "text": ""
+          },
+          "right": {
+            "path": "Skärm H/Magnetfältet Eng Norrsken skärm 3 skärmar825.png",
+            "title": "Magnetic field",
+            "text": "Detail slide."
+          }
+        }
+      },
+      "duration": 12
+    },
+    {
+      "id": "ionosphere",
+      "buttonText": {
+        "sv": "Jonosfären",
+        "en": "Ionosphere"
+      },
+      "media": {
+        "sv": {
+          "left": [
+            {
+              "path": "Skärm V/Jonosfär Plasma sv Norrsken 340.mp4",
+              "title": "Jonosfären",
+              "text": ""
+            },
+            {
+              "path": "Skärm V/Jonosfär kommunikation Sv Norrsken 842.mp4",
+              "title": "Jonosfären",
+              "text": ""
+            }
+          ],
+          "right": {
+            "path": "Skärm H/Jonosfären SV Norrsken skärm 3 skärmar839.png",
+            "title": "Jonosfären",
+            "text": "Fördjupningsbild."
+          }
+        },
+        "en": {
+          "left": [
+            {
+              "path": "Skärm V/Jonosfär Eng Norrsken 845.mp4",
+              "title": "Ionosphere",
+              "text": ""
+            },
+            {
+              "path": "Skärm V/Jonosfär partiklar Eng Norrsken 844.mp4",
+              "title": "Ionosphere",
+              "text": ""
+            },
+            {
+              "path": "Skärm V/Jonosfär kommunikation eng Norrsken 846.mp4",
+              "title": "Ionosphere",
+              "text": ""
+            }
+          ],
+          "right": {
+            "path": "Skärm H/Jonosfären Eng Norrsken skärm 3 skärmar843.png",
+            "title": "Ionosphere",
+            "text": "Detail slide."
+          }
+        }
+      },
+      "duration": 12
+    },
+    {
+      "id": "aurora",
+      "buttonText": {
+        "sv": "Norrskenet",
+        "en": "The aurora"
+      },
+      "media": {
+        "sv": {
+          "left": {
+            "path": "Skärm V/Norrsken sv Norrsken 856.mp4",
+            "title": "Norrskenet",
+            "text": ""
+          },
+          "right": {
+            "path": "Skärm H/Norrsken Sv Norrsken skärm 3 skärmar855.png",
+            "title": "Norrskenet",
+            "text": "Fördjupningsbild."
+          }
+        },
+        "en": {
+          "left": {
+            "path": "Skärm V/Norrsken Eng Norrskeln 859.mp4",
+            "title": "The aurora",
+            "text": ""
+          },
+          "right": {
+            "path": "Skärm H/Norrsken Eng Norrsken skärm 3 skärmar858.png",
+            "title": "The aurora",
+            "text": "Detail slide."
+          }
+        }
+      },
+      "duration": 12
+    },
+    {
+      "id": "sun",
+      "buttonText": {
+        "sv": "Solen",
+        "en": "The Sun"
+      },
+      "media": {
+        "sv": {
+          "left": [
+            {
+              "path": "Skärm V/Olika solar sv Norrsken 85.mp4",
+              "title": "Solen",
+              "text": ""
+            },
+            {
+              "path": "Skärm V/Sol skillnad sv Norrsken 868.mp4",
+              "title": "Solen",
+              "text": ""
+            }
+          ],
+          "right": {
+            "path": "Skärm H/Solen Live Sv Norrsken skärm 3 skärmar875.png",
+            "title": "Solen",
+            "text": "Fördjupningsbild."
+          }
+        },
+        "en": {
+          "left": {
+            "path": "Skärm V/Sol skillnad Eng Norrsken 870.mp4",
+            "title": "The Sun",
+            "text": ""
+          },
+          "right": {
+            "path": "Skärm H/Solen Eng Norrsken skärm 3 skärmar86.png",
+            "title": "The Sun",
+            "text": "Detail slide."
+          }
+        }
+      },
+      "duration": 12
+    },
+    {
+      "id": "solar-storms",
+      "buttonText": {
+        "sv": "Solstormarna",
+        "en": "Solar storms"
+      },
+      "media": {
+        "sv": {
+          "left": [
+            {
+              "path": "Skärm V/Solutbrott 14h sv Norrsken 84.mp4",
+              "title": "Solstormarna",
+              "text": ""
+            },
+            {
+              "path": "Skärm V/Solutbrott 2 Sv Norrsken 810.mp4",
+              "title": "Solstormarna",
+              "text": ""
+            },
+            {
+              "path": "Skärm V/Solutbrott Sv Norrsken 811.mp4",
+              "title": "Solstormarna",
+              "text": ""
+            }
+          ],
+          "right": {
+            "path": "Skärm H/Solstormarna Sv Norrsken skärm 3 skärmar89.png",
+            "title": "Solstormarna",
+            "text": "Fördjupningsbild."
+          }
+        },
+        "en": {
+          "left": [
+            {
+              "path": "Skärm V/Solutbrott 14h Eng Norrsken 87_1.mp4",
+              "title": "Solar storms",
+              "text": ""
+            },
+            {
+              "path": "Skärm V/Solutbrott 2 Eng Norrsken 813.mp4",
+              "title": "Solar storms",
+              "text": ""
+            },
+            {
+              "path": "Skärm V/Solutbrott Eng Norrsken 814.mp4",
+              "title": "Solar storms",
+              "text": ""
+            }
+          ],
+          "right": {
+            "path": "Skärm H/Solstormarna Eng Norrsken skärm 3 skärmar812.png",
+            "title": "Solar storms",
+            "text": "Detail slide."
+          }
+        }
+      },
+      "duration": 12
+    },
+    {
+      "id": "magnetosphere",
+      "buttonText": {
+        "sv": "Magnetosfären",
+        "en": "Magnetosphere"
+      },
+      "media": {
+        "sv": {
+          "left": [
+            {
+              "path": "Skärm V/Magnetosfär solstorm sv Norrsken 828.mp4",
+              "title": "Magnetosfären",
+              "text": ""
+            },
+            {
+              "path": "Skärm V/Magnetosfär partiklar sv Norrsken 829.mp4",
+              "title": "Magnetosfären",
+              "text": ""
+            }
+          ],
+          "right": {
+            "path": "Skärm H/Magnetsosfären SV Norrsken skärm 3 skärmar827.png",
+            "title": "Magnetosfären",
+            "text": "Fördjupningsbild."
+          }
+        },
+        "en": {
+          "left": [
+            {
+              "path": "Skärm V/Magnetosfär eng Norrsken 824.mp4",
+              "title": "Magnetosphere",
+              "text": ""
+            },
+            {
+              "path": "Skärm V/Magnetosfär solstorm eng Norrsken 831.mp4",
+              "title": "Magnetosphere",
+              "text": ""
+            },
+            {
+              "path": "Skärm V/Magnetsosfären partiklar Eng Norrsken 832.mp4",
+              "title": "Magnetosphere",
+              "text": ""
+            }
+          ],
+          "right": {
+            "path": "Skärm H/Magnetosfären Eng Norrsken skärm 3 skärmar830.png",
+            "title": "Magnetosphere",
+            "text": "Detail slide."
+          }
+        }
+      },
+      "duration": 12
+    },
+    {
+      "id": "atmosphere",
+      "buttonText": {
+        "sv": "Atmosfären",
+        "en": "Atmosphere"
+      },
+      "media": {
+        "sv": {
+          "left": [
+            {
+              "path": "Skärm V/Atmosfär tunt lager sv Norrsken 834.mp4",
+              "title": "Atmosfären",
+              "text": ""
+            },
+            {
+              "path": "Skärm V/Atmosfär lager sv Norrsken 835.mp4",
+              "title": "Atmosfären",
+              "text": ""
+            },
+            {
+              "path": "Skärm V/Atmosfär sv Norrsken 837.mp4",
+              "title": "Atmosfären",
+              "text": ""
+            }
+          ],
+          "right": {
+            "path": "Skärm H/Atmosfären SV Norrsken skärm 3 skärmar833.png",
+            "title": "Atmosfären",
+            "text": "Fördjupningsbild."
+          }
+        },
+        "en": {
+          "left": {
+            "path": "Skärm V/Atmosfär eng Norrsken 838.mp4",
+            "title": "Atmosphere",
+            "text": ""
+          },
+          "right": {
+            "path": "Skärm H/Atmosfären ENG Norrsken skärm 3 skärmar836.png",
+            "title": "Atmosphere",
+            "text": "Detail slide."
+          }
+        }
+      },
+      "duration": 12
+    },
+    {
+      "id": "on-earth",
+      "buttonText": {
+        "sv": "På jorden",
+        "en": "On Earth"
+      },
+      "media": {
+        "sv": {
+          "left": [
+            {
+              "path": "Skärm V/Satellit påverkad Sv 2 Norrsken 849.mp4",
+              "title": "På jorden",
+              "text": ""
+            },
+            {
+              "path": "Skärm V/Satellit påverkad Sv 2 Norrsken 849.mp4",
+              "title": "På jorden",
+              "text": ""
+            }
+          ],
+          "right": {
+            "path": "Skärm H/På Jorden Sv Norrsken skärm 3 skärmar847.png",
+            "title": "På jorden",
+            "text": "Fördjupningsbild."
+          }
+        },
+        "en": {
+          "left": [
+            {
+              "path": "Skärm V/Satellit påverkad eng 2 Norrsken 853.mp4",
+              "title": "On Earth",
+              "text": ""
+            },
+            {
+              "path": "Skärm V/Satellit påverkat eng Norrsken 854.mp4",
+              "title": "On Earth",
+              "text": ""
+            }
+          ],
+          "right": {
+            "path": "Skärm H/På Jorden Eng Norrsken skärm 3 skärmar851.png",
+            "title": "On Earth",
+            "text": "Detail slide."
+          }
+        }
+      },
+      "duration": 12
+    },
+    {
+      "id": "scales",
+      "buttonText": {
+        "sv": "Skalorna",
+        "en": "The scales"
+      },
+      "media": {
+        "sv": {
+          "left": {
+            "path": "Skärm V/Skala Sv Norrsken 872.mp4",
+            "title": "Skalorna",
+            "text": ""
+          },
+          "right": {
+            "path": "Skärm H/Skalorna 2 SV Norrsken skärm 3 skärmar871.png",
+            "title": "Skalorna",
+            "text": "Fördjupningsbild."
+          }
+        },
+        "en": {
+          "left": {
+            "path": "Skärm V/Skala Eng Norrsken 874.mp4",
+            "title": "The scales",
+            "text": ""
+          },
+          "right": [
+            {
+              "path": "Skärm H/Skalorna 2 SV Norrsken skärm 3 skärmar871.png",
+              "title": "The scales",
+              "text": "Swedish slide placeholder until an English scale slide is added."
+            },
+            {
+              "path": "Skärm H/Skalorna 2 SV Norrsken skärm 3 skärmar871.png",
+              "title": "The scales",
+              "text": "Second Swedish scale slide placeholder."
+            }
+          ]
+        }
+      },
+      "duration": 12
+    },
+    {
+      "id": "timeline",
+      "buttonText": {
+        "sv": "Tidslinjen",
+        "en": "Timeline"
+      },
+      "media": {
+        "sv": {
+          "left": {
+            "path": "Skärm V/Sol skillnad sv Norrsken 868.mp4",
+            "title": "Tidslinjen",
+            "text": ""
+          },
+          "right": {
+            "path": "Skärm H/Tidslinjen SV Norrsken skärm 3 skärmar867.png",
+            "title": "Tidslinjen",
+            "text": "Fördjupningsbild."
+          }
+        },
+        "en": {
+          "left": {
+            "path": "Skärm V/Sol skillnad Eng Norrsken 870.mp4",
+            "title": "Timeline",
+            "text": ""
+          },
+          "right": {
+            "path": "Skärm H/Tidslinjen Eng Norrsken skärm 3 skärmar869.png",
+            "title": "Timeline",
+            "text": "Detail slide."
+          }
+        }
+      },
+      "duration": 12
+    },
+    {
+      "id": "measurements",
+      "buttonText": {
+        "sv": "Mätningarna",
+        "en": "Measurements"
+      },
+      "media": {
+        "sv": {
+          "left": {
+            "path": "Skärm V/Instrument sv Norrsken 863.png",
+            "title": "Mätningarna",
+            "text": ""
+          },
+          "right": {
+            "path": "Skärm H/Mätningarna Sv Norrsken skärm 3 skärmar861.png",
+            "title": "Mätningarna",
+            "text": "Fördjupningsbild."
+          }
+        },
+        "en": {
+          "left": {
+            "path": "Skärm V/Instrument eng Norrsken 866.png",
+            "title": "Measurements",
+            "text": ""
+          },
+          "right": {
+            "path": "Skärm H/Mätningar Eng Norrsken skärm 3 skärmar864.png",
+            "title": "Measurements",
+            "text": "Detail slide."
+          }
+        }
+      },
+      "duration": 12
+    }
+  ]
+}

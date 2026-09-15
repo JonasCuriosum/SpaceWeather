@@ -1,0 +1,436 @@
+{
+  "files": [
+    {
+      "path": "Skärm H/Atmosfären ENG Norrsken skärm 3 skärmar836.png",
+      "label": "Atmosfären ENG Norrsken skärm 3 skärmar836.png",
+      "type": "image",
+      "screen": "H"
+    },
+    {
+      "path": "Skärm H/Atmosfären SV Norrsken skärm 3 skärmar833.png",
+      "label": "Atmosfären SV Norrsken skärm 3 skärmar833.png",
+      "type": "image",
+      "screen": "H"
+    },
+    {
+      "path": "Skärm H/Jonosfären Eng Norrsken skärm 3 skärmar843.png",
+      "label": "Jonosfären Eng Norrsken skärm 3 skärmar843.png",
+      "type": "image",
+      "screen": "H"
+    },
+    {
+      "path": "Skärm H/Jonosfären SV Norrsken skärm 3 skärmar839.png",
+      "label": "Jonosfären SV Norrsken skärm 3 skärmar839.png",
+      "type": "image",
+      "screen": "H"
+    },
+    {
+      "path": "Skärm H/Magnetfältet Eng Norrsken skärm 3 skärmar825.png",
+      "label": "Magnetfältet Eng Norrsken skärm 3 skärmar825.png",
+      "type": "image",
+      "screen": "H"
+    },
+    {
+      "path": "Skärm H/Magnetfältet SV Norrsken skärm 3 skärmar823.png",
+      "label": "Magnetfältet SV Norrsken skärm 3 skärmar823.png",
+      "type": "image",
+      "screen": "H"
+    },
+    {
+      "path": "Skärm H/Magnetosfären Eng Norrsken skärm 3 skärmar830.png",
+      "label": "Magnetosfären Eng Norrsken skärm 3 skärmar830.png",
+      "type": "image",
+      "screen": "H"
+    },
+    {
+      "path": "Skärm H/Magnetsosfären SV Norrsken skärm 3 skärmar827.png",
+      "label": "Magnetsosfären SV Norrsken skärm 3 skärmar827.png",
+      "type": "image",
+      "screen": "H"
+    },
+    {
+      "path": "Skärm H/Mätningar Eng Norrsken skärm 3 skärmar864.png",
+      "label": "Mätningar Eng Norrsken skärm 3 skärmar864.png",
+      "type": "image",
+      "screen": "H"
+    },
+    {
+      "path": "Skärm H/Mätningarna Sv Norrsken skärm 3 skärmar861.png",
+      "label": "Mätningarna Sv Norrsken skärm 3 skärmar861.png",
+      "type": "image",
+      "screen": "H"
+    },
+    {
+      "path": "Skärm H/Norrsken Eng Norrsken skärm 3 skärmar858.png",
+      "label": "Norrsken Eng Norrsken skärm 3 skärmar858.png",
+      "type": "image",
+      "screen": "H"
+    },
+    {
+      "path": "Skärm H/Norrsken Sv Norrsken skärm 3 skärmar855.png",
+      "label": "Norrsken Sv Norrsken skärm 3 skärmar855.png",
+      "type": "image",
+      "screen": "H"
+    },
+    {
+      "path": "Skärm H/På Jorden Eng Norrsken skärm 3 skärmar851.png",
+      "label": "På Jorden Eng Norrsken skärm 3 skärmar851.png",
+      "type": "image",
+      "screen": "H"
+    },
+    {
+      "path": "Skärm H/På Jorden Sv Norrsken skärm 3 skärmar847.png",
+      "label": "På Jorden Sv Norrsken skärm 3 skärmar847.png",
+      "type": "image",
+      "screen": "H"
+    },
+    {
+      "path": "Skärm H/Rymdväder SV Norrsken skärm 3 skärmar8.png",
+      "label": "Rymdväder SV Norrsken skärm 3 skärmar8.png",
+      "type": "image",
+      "screen": "H"
+    },
+    {
+      "path": "Skärm H/Rymdvädern Eng Norrsken skärm 3 skärmar82.png",
+      "label": "Rymdvädern Eng Norrsken skärm 3 skärmar82.png",
+      "type": "image",
+      "screen": "H"
+    },
+    {
+      "path": "Skärm H/Skalorna 2 SV Norrsken skärm 3 skärmar871.png",
+      "label": "Skalorna 2 SV Norrsken skärm 3 skärmar871.png",
+      "type": "image",
+      "screen": "H"
+    },
+    {
+      "path": "Skärm H/Skalorna SV Norrsken skärm 3 skärmar873.png",
+      "label": "Skalorna SV Norrsken skärm 3 skärmar873.png",
+      "type": "image",
+      "screen": "H"
+    },
+    {
+      "path": "Skärm H/Solen Eng Norrsken skärm 3 skärmar86.png",
+      "label": "Solen Eng Norrsken skärm 3 skärmar86.png",
+      "type": "image",
+      "screen": "H"
+    },
+    {
+      "path": "Skärm H/Solen Live ENG Norrsken skärm 3 skärmar877.png",
+      "label": "Solen Live ENG Norrsken skärm 3 skärmar877.png",
+      "type": "image",
+      "screen": "H"
+    },
+    {
+      "path": "Skärm H/Solen Live Sv Norrsken skärm 3 skärmar875.png",
+      "label": "Solen Live Sv Norrsken skärm 3 skärmar875.png",
+      "type": "image",
+      "screen": "H"
+    },
+    {
+      "path": "Skärm H/Solen Sv Norrsken skärm 3 skärmar83.png",
+      "label": "Solen Sv Norrsken skärm 3 skärmar83.png",
+      "type": "image",
+      "screen": "H"
+    },
+    {
+      "path": "Skärm H/Solstormarna Eng Norrsken skärm 3 skärmar812.png",
+      "label": "Solstormarna Eng Norrsken skärm 3 skärmar812.png",
+      "type": "image",
+      "screen": "H"
+    },
+    {
+      "path": "Skärm H/Solstormarna Sv Norrsken skärm 3 skärmar89.png",
+      "label": "Solstormarna Sv Norrsken skärm 3 skärmar89.png",
+      "type": "image",
+      "screen": "H"
+    },
+    {
+      "path": "Skärm H/Solvinden Eng Norrsken skärm 3 skärmar819.png",
+      "label": "Solvinden Eng Norrsken skärm 3 skärmar819.png",
+      "type": "image",
+      "screen": "H"
+    },
+    {
+      "path": "Skärm H/Solvinden Sv Norrsken skärm 3 skärmar815.png",
+      "label": "Solvinden Sv Norrsken skärm 3 skärmar815.png",
+      "type": "image",
+      "screen": "H"
+    },
+    {
+      "path": "Skärm H/Tidslinjen Eng Norrsken skärm 3 skärmar869.png",
+      "label": "Tidslinjen Eng Norrsken skärm 3 skärmar869.png",
+      "type": "image",
+      "screen": "H"
+    },
+    {
+      "path": "Skärm H/Tidslinjen SV Norrsken skärm 3 skärmar867.png",
+      "label": "Tidslinjen SV Norrsken skärm 3 skärmar867.png",
+      "type": "image",
+      "screen": "H"
+    },
+    {
+      "path": "Skärm V/Atmosfär eng Norrsken 838.mp4",
+      "label": "Atmosfär eng Norrsken 838.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Atmosfär lager sv Norrsken 835.mp4",
+      "label": "Atmosfär lager sv Norrsken 835.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Atmosfär sv Norrsken 837.mp4",
+      "label": "Atmosfär sv Norrsken 837.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Atmosfär tunt lager sv Norrsken 834.mp4",
+      "label": "Atmosfär tunt lager sv Norrsken 834.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Instrument eng Norrsken 866.png",
+      "label": "Instrument eng Norrsken 866.png",
+      "type": "image",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Instrument sv Norrsken 863.png",
+      "label": "Instrument sv Norrsken 863.png",
+      "type": "image",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Jonosfär Eng Norrsken 845.mp4",
+      "label": "Jonosfär Eng Norrsken 845.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Jonosfär kommunikation eng Norrsken 846.mp4",
+      "label": "Jonosfär kommunikation eng Norrsken 846.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Jonosfär kommunikation Sv Norrsken 842.mp4",
+      "label": "Jonosfär kommunikation Sv Norrsken 842.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Jonosfär partiklar Eng Norrsken 844.mp4",
+      "label": "Jonosfär partiklar Eng Norrsken 844.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Jonosfär Plasma sv Norrsken 340.mp4",
+      "label": "Jonosfär Plasma sv Norrsken 340.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Jonosfär plasma sv Norrsken 841.mp4",
+      "label": "Jonosfär plasma sv Norrsken 841.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Laddade partiklar Eng Norrsken 860.mp4",
+      "label": "Laddade partiklar Eng Norrsken 860.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Laddade partiklar SV Norrsken 857.mp4",
+      "label": "Laddade partiklar SV Norrsken 857.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Magnetosfär eng Norrsken 824.mp4",
+      "label": "Magnetosfär eng Norrsken 824.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Magnetosfär partiklar sv Norrsken 829.mp4",
+      "label": "Magnetosfär partiklar sv Norrsken 829.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Magnetosfär solstorm eng Norrsken 831.mp4",
+      "label": "Magnetosfär solstorm eng Norrsken 831.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Magnetosfär solstorm sv Norrsken 828.mp4",
+      "label": "Magnetosfär solstorm sv Norrsken 828.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Magnetsosfären partiklar Eng Norrsken 832.mp4",
+      "label": "Magnetsosfären partiklar Eng Norrsken 832.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Norrsken 826.mp4",
+      "label": "Norrsken 826.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Norrsken 88.mp4",
+      "label": "Norrsken 88.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Norrsken Eng Norrskeln 859.mp4",
+      "label": "Norrsken Eng Norrskeln 859.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Norrsken sv Norrsken 856.mp4",
+      "label": "Norrsken sv Norrsken 856.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Olika solar sv Norrsken 85.mp4",
+      "label": "Olika solar sv Norrsken 85.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Satellit påverkad eng 2 Norrsken 853.mp4",
+      "label": "Satellit påverkad eng 2 Norrsken 853.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Satellit påverkad Sv 2 Norrsken 849.mp4",
+      "label": "Satellit påverkad Sv 2 Norrsken 849.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Satellit påverkad sv Norrsken 850.mp4",
+      "label": "Satellit påverkad sv Norrsken 850.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Satellit påverkat eng Norrsken 854.mp4",
+      "label": "Satellit påverkat eng Norrsken 854.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Skala Eng Norrsken 874.mp4",
+      "label": "Skala Eng Norrsken 874.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Skala Sv Norrsken 872.mp4",
+      "label": "Skala Sv Norrsken 872.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Sol skillnad Eng Norrsken 870.mp4",
+      "label": "Sol skillnad Eng Norrsken 870.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Sol skillnad sv Norrsken 868.mp4",
+      "label": "Sol skillnad sv Norrsken 868.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Solutbrott 14h Eng Norrsken 87_1.mp4",
+      "label": "Solutbrott 14h Eng Norrsken 87_1.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Solutbrott 14h sv Norrsken 84.mp4",
+      "label": "Solutbrott 14h sv Norrsken 84.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Solutbrott 2 Eng Norrsken 813.mp4",
+      "label": "Solutbrott 2 Eng Norrsken 813.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Solutbrott 2 Sv Norrsken 810.mp4",
+      "label": "Solutbrott 2 Sv Norrsken 810.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Solutbrott Eng Norrsken 814.mp4",
+      "label": "Solutbrott Eng Norrsken 814.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Solutbrott Sv Norrsken 811.mp4",
+      "label": "Solutbrott Sv Norrsken 811.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Solvind 1 Eng Norrsken 822.mp4",
+      "label": "Solvind 1 Eng Norrsken 822.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Solvind 2 Eng Norrsken 821.mp4",
+      "label": "Solvind 2 Eng Norrsken 821.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Solvind 3 Eng Norrsken 820.mp4",
+      "label": "Solvind 3 Eng Norrsken 820.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Solvind 3 Sv Norrsken 818.mp4",
+      "label": "Solvind 3 Sv Norrsken 818.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Solvind partiklar sv Norrsken 817.mp4",
+      "label": "Solvind partiklar sv Norrsken 817.mp4",
+      "type": "video",
+      "screen": "V"
+    },
+    {
+      "path": "Skärm V/Solvind solen sv Norrsken 816.mp4",
+      "label": "Solvind solen sv Norrsken 816.mp4",
+      "type": "video",
+      "screen": "V"
+    }
+  ]
+}

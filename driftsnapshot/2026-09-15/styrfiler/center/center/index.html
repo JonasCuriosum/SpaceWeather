@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Rymdväder - BrightSign Simulator</title>
+    <link rel="stylesheet" href="src/style.css?v=20260527-3">
+  </head>
+  <body>
+    <main class="simulator" aria-label="BrightSign simulator med tre skärmar">
+      <section class="screen output-screen" aria-label="Skärm V">
+        <header class="screen-header">
+          <span>Skärm V</span>
+          <span id="left-status" class="status-pill">Idle</span>
+        </header>
+        <div id="left-content" class="content-stage idle-stage"></div>
+      </section>
+
+      <section class="screen touch-screen" aria-label="Skärm C touch">
+        <header class="screen-header">
+          <span>Skärm C</span>
+          <span id="timer" class="status-pill">Redo</span>
+        </header>
+
+        <div class="touch-artboard">
+          <img id="touch-image" class="touch-image" src="Skärm C/Norrsken buttons 2026_Sida_1.png" alt="">
+          <div id="button-grid" class="button-grid image-hotspots" aria-label="Ämnesknappar"></div>
+          <div class="language-switch image-language-switch" aria-label="Språkval">
+            <button id="lang-sv" class="lang-button active" type="button" data-lang="sv">SV</button>
+            <button id="lang-en" class="lang-button" type="button" data-lang="en">EN</button>
+          </div>
+        </div>
+
+        <section class="media-editor" aria-label="Media per knapp">
+          <div class="editor-column">
+            <label for="left-media-select">Skärm V</label>
+            <div class="editor-row">
+              <select id="left-media-select"></select>
+              <button id="add-left-media" class="add-media-button" type="button" aria-label="Lägg till media på Skärm V">+</button>
+            </div>
+            <ol id="left-playlist" class="playlist-list"></ol>
+          </div>
+
+          <div class="editor-column">
+            <label for="right-media-select">Skärm H</label>
+            <div class="editor-row">
+              <select id="right-media-select"></select>
+              <button id="add-right-media" class="add-media-button" type="button" aria-label="Lägg till media på Skärm H">+</button>
+            </div>
+            <ol id="right-playlist" class="playlist-list"></ol>
+          </div>
+
+          <div class="editor-actions">
+            <button id="refresh-media" class="export-button" type="button">Ladda om media</button>
+            <button id="export-content" class="export-button" type="button">Export JSON</button>
+          </div>
+          <textarea id="export-output" class="export-output" readonly aria-label="Exporterad content JSON"></textarea>
+        </section>
+      </section>
+
+      <section class="screen output-screen" aria-label="Skärm H">
+        <header class="screen-header">
+          <span>Skärm H</span>
+          <span id="right-status" class="status-pill">Idle</span>
+        </header>
+        <div id="right-content" class="content-stage idle-stage"></div>
+      </section>
+    </main>
+
+    <script src="config/player-config.js?v=20260527-1"></script>
+    <script src="src/app.js?v=20260527-4"></script>
+  </body>
+</html>
